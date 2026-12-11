@@ -118,14 +118,14 @@ a:hover { color: var(--terra-dark); }
 
 /* ---------- Héroe ---------- */
 .hero {
-  /* Sin foto de stock: degradado carbón + titular.
-     El video real del equipo va aquí cuando llegue (ver el
-     bloque <video> comentado en el HTML). */
+  /* Fondo: video real de la perforadora (11 dic 2026) sobre
+     degradado carbón de respaldo. */
   background:
     repeating-linear-gradient(115deg, rgba(255,255,255,.025) 0 2px, transparent 2px 26px),
     linear-gradient(160deg, var(--char-deep) 0%, var(--char) 52%, var(--char-dark) 100%);
   color: var(--cream);
   position: relative;
+  overflow: hidden;
 }
 .hero::after {
   content: "";
@@ -146,21 +146,32 @@ a:hover { color: var(--terra-dark); }
   color: var(--sand);
 }
 
-/* Lockup principal reconstruido en HTML/CSS (11 dic 2026):
-   corazón + GRAENT + líneas bilingües en blanco, centrado,
-   margen mínimo. */
-.hero-lockup { text-align: center; margin: 0 auto 1.25rem; }
-.hero-lockup-mark { display: block; width: min(300px, 62vw); height: auto; margin: 0 auto; }
-.hero-lockup-name {
-  font-family: var(--font-head); font-weight: 700;
-  font-size: clamp(3.4rem, 12vw, 6rem); line-height: 1;
-  letter-spacing: .1em; text-indent: .1em; color: var(--white);
-  margin-top: .25rem;
+/* Logo exacto de Fernando en el centro (11 dic 2026): imagen
+   completa en blanco, grande, margen mínimo. Video real de la
+   perforadora de fondo con capa oscura para legibilidad. */
+.hero-video {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
 }
-.hero-lockup-line {
-  font-family: var(--font-head); font-weight: 600;
-  font-size: clamp(.78rem, 2.8vw, 1.05rem); line-height: 1.35;
-  letter-spacing: .22em; text-indent: .22em; color: var(--white);
+.hero-shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(18,20,22,.62) 0%, rgba(18,20,22,.55) 55%, rgba(18,20,22,.72) 100%);
+}
+.hero-inner { position: relative; z-index: 1; }
+.hero-logo-exact {
+  display: block;
+  width: min(760px, 94vw); height: auto;
+  margin: 0 auto .5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-video { display: none; }
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(18,20,22,.62), rgba(18,20,22,.72)),
+      url("/assets/poster-hero.jpg") center / cover no-repeat,
+      linear-gradient(160deg, var(--char-deep) 0%, var(--char) 52%, var(--char-dark) 100%);
+  }
 }
 .hero h1, .page-title {
   margin: 0 0 1rem;
