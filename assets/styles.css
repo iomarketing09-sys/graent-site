@@ -146,7 +146,22 @@ a:hover { color: var(--terra-dark); }
   color: var(--sand);
 }
 
-.hero-logo { display: block; width: min(440px, 88vw); height: auto; margin: 0 0 1rem; }
+/* Lockup principal reconstruido en HTML/CSS (11 dic 2026):
+   corazón + GRAENT + líneas bilingües en blanco, centrado,
+   margen mínimo. */
+.hero-lockup { text-align: center; margin: 0 auto 1.25rem; }
+.hero-lockup-mark { display: block; width: min(300px, 62vw); height: auto; margin: 0 auto; }
+.hero-lockup-name {
+  font-family: var(--font-head); font-weight: 700;
+  font-size: clamp(3.4rem, 12vw, 6rem); line-height: 1;
+  letter-spacing: .1em; text-indent: .1em; color: var(--white);
+  margin-top: .25rem;
+}
+.hero-lockup-line {
+  font-family: var(--font-head); font-weight: 600;
+  font-size: clamp(.78rem, 2.8vw, 1.05rem); line-height: 1.35;
+  letter-spacing: .22em; text-indent: .22em; color: var(--white);
+}
 .hero h1, .page-title {
   margin: 0 0 1rem;
   font-family: var(--font-head);
