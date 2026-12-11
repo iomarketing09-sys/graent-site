@@ -12,6 +12,32 @@
 
   document.documentElement.classList.add('js');
 
+  /* ---------- Video de fondo del héroe ----------
+     El MP4 real (timelapse de la perforadora, 10 s) se sirve en
+     27 fragmentos de 75 KB en /assets/video-chunks/ porque no puede
+     vivir en el repo (sin binarios) ni subirse de una pieza al
+     despliegue. Aquí se reensambla en un Blob y se reproduce en
+     silencio en loop. Si algo falla, queda el póster de fondo. */
+  var heroVideo = document.querySelector('video.hero-video[data-video-chunks]');
+  if (heroVideo && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var chunkCount = parseInt(heroVideo.getAttribute('data-video-chunks'), 10);
+    var chunkUrls = [];
+    for (var ci = 0; ci < chunkCount; ci++) {
+      chunkUrls.push('/assets/video-chunks/v' + String(ci).padStart(3, '0') + '.bin');
+    }
+    Promise.all(chunkUrls.map(function (u) {
+      return fetch(u).then(function (r) {
+        if (!r.ok) throw new Error('chunk ' + u + ' ' + r.status);
+        return r.arrayBuffer();
+      });
+    })).then(function (parts) {
+      var blob = new Blob(parts, { type: 'video/mp4' });
+      heroVideo.src = URL.createObjectURL(blob);
+      var playPromise = heroVideo.play();
+      if (playPromise && playPromise.catch) playPromise.catch(function () {});
+    }).catch(function () { /* queda el póster */ });
+  }
+
   /* ---------- Medición: IDs PENDIENTES ---------- */
   /* PENDIENTE: crear la propiedad GA4 propia de Graent y
      sustituir "G-PENDIENTE" por el ID real (G-XXXXXXXXXX).
