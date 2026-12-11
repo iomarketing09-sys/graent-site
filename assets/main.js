@@ -25,12 +25,17 @@
     for (var ci = 0; ci < chunkCount; ci++) {
       chunkUrls.push('/assets/video-chunks/v' + String(ci).padStart(3, '0') + '.bin');
     }
-    Promise.all(chunkUrls.map(function (u) {
+    function fetchChunk(u, tries) {
       return fetch(u).then(function (r) {
         if (!r.ok) throw new Error('chunk ' + u + ' ' + r.status);
         return r.arrayBuffer();
+      }).catch(function (e) {
+        if (tries <= 1) throw e;
+        return new Promise(function (res) { setTimeout(res, 1500); })
+          .then(function () { return fetchChunk(u, tries - 1); });
       });
-    })).then(function (parts) {
+    }
+    Promise.all(chunkUrls.map(function (u) { return fetchChunk(u, 4); })).then(function (parts) {
       var blob = new Blob(parts, { type: 'video/mp4' });
       heroVideo.src = URL.createObjectURL(blob);
       var playPromise = heroVideo.play();
