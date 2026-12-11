@@ -165,7 +165,7 @@ a:hover { color: var(--terra-dark); }
 .hero-inner { position: relative; z-index: 1; }
 .hero-logo-exact {
   display: block;
-  width: min(760px, 94vw); height: auto;
+  width: min(520px, 92vw); height: auto;
   margin: 0 auto .5rem;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -217,7 +217,7 @@ a:hover { color: var(--terra-dark); }
 .proof-inner {
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: 1.1rem 1.25rem;
+  padding: .55rem 1.25rem;
   display: flex; flex-wrap: wrap; gap: .4rem 2rem;
   font-family: var(--font-head);
   font-size: 1.15rem; letter-spacing: .06em; text-transform: uppercase;
