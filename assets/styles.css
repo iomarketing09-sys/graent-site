@@ -218,9 +218,10 @@ a:hover { color: var(--terra-dark); }
   max-width: var(--wrap);
   margin: 0 auto;
   padding: .55rem 1.25rem;
-  display: flex; flex-wrap: wrap; gap: .4rem 2rem;
+  display: flex; flex-wrap: nowrap; gap: .4rem clamp(.7rem, 3.5vw, 2rem);
   font-family: var(--font-head);
-  font-size: 1.15rem; letter-spacing: .06em; text-transform: uppercase;
+  font-size: clamp(.85rem, 4.4vw, 1.15rem); letter-spacing: .06em; text-transform: uppercase;
+  white-space: nowrap;
 }
 .proof-inner strong { color: var(--sand); font-weight: 700; }
 
