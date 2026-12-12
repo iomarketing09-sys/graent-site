@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+<title id="title">Acarreo de minerales</title><desc id="desc">Icono lineal corporativo para GRAENT.</desc>
+<style>.a{fill:none;stroke:#C16140;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.s{fill:none;stroke:#6A766A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.a-fill{fill:#C16140;stroke:none}</style>
+<path class="a" d="M8 39h8l6-14h19l7 14h8v12H8zM22 25l-3 14h31M26 30h12M24 34h15"/><circle class="s" cx="19" cy="51" r="4"/><circle class="s" cx="47" cy="51" r="4"/><path class="s" d="M14 22l4-4 4 4 4-6 4 6"/>
+</svg>
