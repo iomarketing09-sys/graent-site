@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+<title id="title">Aforo e informe</title><desc id="desc">Icono lineal corporativo para GRAENT.</desc>
+<style>.a{fill:none;stroke:#C16140;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.s{fill:none;stroke:#6A766A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.a-fill{fill:#C16140;stroke:none}</style>
+<path class="a" d="M14 14h27l9 9v29H14zM41 14v10h9M21 31h21M21 37h21M21 43h13"/><path class="s" d="M9 26v6c0 5 5 5 5 9M9 41c-3 4 0 8 4 8"/><path class="s" d="M9 49c2-3 5-3 7 0"/>
+</svg>

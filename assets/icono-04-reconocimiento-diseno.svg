@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+<title id="title">Reconocimiento y diseño</title><desc id="desc">Icono lineal corporativo para GRAENT.</desc>
+<style>.a{fill:none;stroke:#C16140;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.s{fill:none;stroke:#6A766A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.a-fill{fill:#C16140;stroke:none}</style>
+<path class="a" d="M12 16l13-5 14 5 13-5v37l-13 5-14-5-13 5zM25 11v37M39 16v37"/><circle class="s" cx="32" cy="30" r="7"/><path class="s" d="M32 19v4M32 37v4M21 30h4M39 30h4"/>
+</svg>

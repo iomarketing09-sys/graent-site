@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+<title id="title">Diagnóstico del subsuelo</title><desc id="desc">Icono lineal corporativo para GRAENT.</desc>
+<style>.a{fill:none;stroke:#C16140;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.s{fill:none;stroke:#6A766A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.a-fill{fill:#C16140;stroke:none}</style>
+<path class="a" d="M8 22h48"/><path class="s" d="M9 31c8-7 15 7 23 0s15 7 23 0M9 40c8-7 15 7 23 0s15 7 23 0M9 49c8-7 15 7 23 0s15 7 23 0"/><path class="a" d="M32 11v9M27 11h10"/><circle class="a-fill" cx="32" cy="22" r="3"/>
+</svg>
