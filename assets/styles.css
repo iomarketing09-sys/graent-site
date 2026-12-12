@@ -256,13 +256,15 @@ a:hover { color: var(--terra-dark); }
   border: 1px solid var(--line);
   border-top: 4px solid var(--terra);
   border-radius: var(--radius);
-  padding: 1.15rem 1.2rem 1.05rem;
-  display: flex; flex-direction: row; align-items: flex-start; gap: 1rem;
+  padding: 1.4rem 1.3rem;
+  display: flex; flex-direction: column;
   transition: transform .2s ease, box-shadow .2s ease;
 }
 .card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(51,50,51,.12); }
-.card-icon { flex: 0 0 auto; width: 88px; height: 88px; margin-top: .15rem; }
-.card-body { display: flex; flex-direction: column; min-width: 0; }
+/* Servicios: titulo arriba, fila icono grande + descripcion (Fernando, 11 dic) */
+.card-row { display: flex; align-items: center; gap: 1rem; margin: 0 0 .7rem; }
+.card-icon { flex: 0 0 auto; width: clamp(128px, 42%, 160px); height: 120px; }
+.card .card-row p { margin: 0; }
 .card-icon img { width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
 .card h3 {
   margin: 0 0 .45rem;
@@ -274,7 +276,10 @@ a:hover { color: var(--terra-dark); }
 
 /* ---------- Pasos ---------- */
 .steps { display: grid; gap: 1rem; grid-template-columns: 1fr; counter-reset: step; }
-.step { display: block; }
+/* Como trabajamos: icono como vineta a la izquierda, texto a la derecha (Fernando, 11 dic) */
+.step { display: flex; align-items: flex-start; gap: .9rem; }
+.step .step-icon { flex: 0 0 auto; width: 64px; height: 64px; margin: 0; }
+.step-body { min-width: 0; }
 .step h3 {
   margin: 0 0 .25rem;
   font-family: var(--font-head); font-weight: 700; text-transform: uppercase;
